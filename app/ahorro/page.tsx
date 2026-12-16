@@ -38,7 +38,7 @@ export default function AhorroPage() {
       icon: "/images/ahorro4.png",
       title: "Programa de Embajadores VM",
       description:
-        "A través de este programa de crowdfunding puedes recaudar dinero en eventos como tu cumpleaños, navidad, etc. A través de un enlace que te enviaremos, tus familiares y amigos van a poder regalarte el dinero equivalente a un producto o servicio para tu experiencia educativa en el extranjero como pueden ser los tickets aéreos, seguros médicos, alojamiento, curso de idioma o lo que consideres necesario.",
+        "El Programa de Embajadores de Vaga-Mundo te permite monetizar tu comunidad y ganar ingresos en USD recomendando experiencias reales de estudio, trabajo y viajes en el exterior. Al unirte sin costo ni inversión inicial, obtendrás un código personalizado para compartir con tu audiencia y recibirás comisiones por cada nueva reserva realizada. Además, podrás colaborar estratégicamente con nosotros mediante sorteos, contenidos conjuntos y beneficios exclusivos para hacer crecer tu proyecto digital.\n\nSi prefieres vivir la experiencia tú mismo, puedes transformar tus comisiones en VM Coins, obteniendo un 15% adicional de valor para financiar tus próximos cursos, alojamientos o pasajes aéreos. ¡Convierte la confianza de tus seguidores en ingresos directos o en tu siguiente viaje internacional!",
       whatsappText: "¡Hola, Vaga-Mundo! Quiero más información sobre el Programa de Embajadores VM.",
       image: "/images/ahorrofoto4.png",
       imagePosition: "left",
